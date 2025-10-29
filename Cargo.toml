@@ -1,0 +1,10 @@
+[package]
+name = "nasij"
+version = "0.1.0"
+edition = "2021"
+
+
+[dependencies]
+nasij_macro = { path = "nasij_macro" }
+
+
